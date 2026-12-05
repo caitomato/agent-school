@@ -30,3 +30,13 @@
 实际贡献进入 `.github/AI_CONTRIBUTORS.json`，使用完整 SHA 引用。待审查时记录原因并保留任务文件。生态头像使用官方资源。
 
 共同作者须有实际贡献，署名邮箱通过官方资料或 GitHub 已关联的公开提交核验。在实际共同开发的提交中使用 `Co-authored-by: Codex <noreply@openai.com>` 等已核验的 trailer。提交正文与 trailer 之间留空行。合并后检查 GitHub 的归属结果。[GitHub 共同作者说明](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)
+
+## 开发与验收
+
+使用 Node.js 22.18+ 和 Python 3.9+。运行 npm ci 后执行 npm run check，覆盖 strict TypeScript、ESLint、课程校验、JavaScript 兼容测试、Python 实验、CLI 打包安装、Vite 构建和发布目录审计。
+
+- 教学运行时与缓存位于 publish/loader/scripts，类型契约位于 packages/core。已有 .mjs 入口转发到 .mts。CLI 把 TypeScript 编译为 JavaScript，并随 npm 包交付薄加载器。
+- scripts/build-site.mts 读取公开清单并渲染 web 下的 HTML 模板。Vite 编译浏览器 TypeScript 和 CSS。发布以原有 Pages 相对路径提供静态页面与 Markdown。
+- labs/python 与 labs/typescript 按同一组主题练习。旧实验路径仍可运行。单独验证可用 npm run test:python、npm run test:cli 和 npm run build。
+
+发布 npm 包前运行 npm run test:cli，核对 @caitomato scope 的发布权限。

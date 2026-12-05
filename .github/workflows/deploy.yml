@@ -2,7 +2,6 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
-    paths: [manifest.json, '.github/workflows/deploy.yml', 'web/**', 'scripts/build-site.mjs']
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,10 +20,11 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: npm ci
-      - run: npm run validate
-      - run: npm test
-      - run: npm run build
+      - run: npm run check
       - run: node scripts/check-publication.mjs --tag
       - uses: actions/upload-pages-artifact@v3
         with:

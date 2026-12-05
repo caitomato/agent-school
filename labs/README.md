@@ -1,5 +1,7 @@
 # 原创实验
 
+双语言实践见 [Python](python/README.md) 和 [TypeScript](typescript/README.md)。两个版本都包含十个对应主题及测试。
+
 - [1. 调用 LLM API](llm-api/README.md)
 - [2. 实现工具调用与注册表](tool-calling/README.md)
 - [3. 实现最小 Agent Loop](agent-loop/README.md)

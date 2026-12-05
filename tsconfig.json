@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "lib": ["ES2023", "DOM", "DOM.Iterable", "DOM.AsyncIterable"]
+  },
+  "include": ["packages/**/*.mts", "publish/loader/scripts/*.mts", "scripts/*.mts", "cli/src/*.mts", "web/src/*.ts", "labs/typescript/**/*.mts"]
+}

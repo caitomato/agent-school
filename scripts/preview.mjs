@@ -1,7 +1,7 @@
 
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import { extname, join, resolve, sep } from "node:path";
+import { extname, resolve, sep } from "node:path";
 
 const local = process.argv.includes("--local");
 const port = Number(process.env.C2AI_PREVIEW_PORT || 4173);

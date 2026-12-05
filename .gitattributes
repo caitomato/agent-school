@@ -1,1 +1,6 @@
 * text=auto eol=lf
+
+manifest.json linguist-generated=true
+references/curriculum.json linguist-generated=true
+references/learning-graph.json linguist-generated=true
+package-lock.json linguist-generated=true

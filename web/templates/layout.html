@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} · C²AI Agent School</title>
+  <link rel="stylesheet" href="{{assets}}site.css">
+</head>
+<body>
+  <header class="top"><div class="shell">
+    <a class="brand" href="{{base}}index.html"><span class="mark">C²</span>Agent School</a>
+    <nav aria-label="站点导航">
+      <a href="{{base}}references/curriculum.html">课程</a>
+      <a href="{{base}}labs/README.html">实验</a>
+      <a href="{{base}}install.html">安装</a>
+      <button class="theme" data-theme-toggle aria-pressed="false" type="button">切换主题</button>
+    </nav>
+  </div></header>
+  {{body}}
+  <footer class="footer"><div class="shell">
+    <span>C²AI Agent School · caitomato</span>
+    <div><a href="{{repository}}">GitHub</a> · <a href="{{base}}NOTICE.html">版权</a> · <a href="{{base}}CONTRIBUTING.html">贡献</a></div>
+  </div></footer>
+  {{mermaid}}
+  <script type="module" src="{{assets}}site.js"></script>
+</body>
+</html>

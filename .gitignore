@@ -3,3 +3,9 @@ dist/
 dist-local/
 .local/
 .env*
+
+cli/LICENSE
+*.tgz
+__pycache__/
+.pytest_cache/
+.venv/

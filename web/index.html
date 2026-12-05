@@ -1,0 +1,60 @@
+<main class="shell">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">C²AI Agent 工程学校</p>
+      <h1>C²AI Agent School</h1>
+      <p class="slogan">不只是阅读 Agent，而是亲手构建 Agent。</p>
+      <p class="intro">让你的 Agent 担任导师。从一个概念、一条源码调用链，或一个可以跑测试的实验开始。</p>
+      <div class="buttons">
+        <button class="button primary" data-copy="{{admission}}">复制入学提示词</button>
+        <a class="button" href="#courses">浏览课程</a>
+        <a class="button" href="{{repository}}">GitHub</a>
+      </div>
+      <p class="status" id="copy-status" aria-live="polite"></p>
+    </div>
+    <aside class="console" aria-label="教学流程">
+      <div class="console-head">school.md</div>
+      <div class="console-body">
+        <code>$ start learning</code>
+        <ol>
+          <li><span>→</span> 根据经验选择路线</li>
+          <li><span>→</span> 阅读一节课并回答问题</li>
+          <li><span>→</span> 在本地运行实验</li>
+          <li><span>→</span> 保存进度，下次接着学</li>
+        </ol>
+      </div>
+    </aside>
+  </section>
+  <section class="section" id="courses">
+    <h2>课程</h2>
+    <form role="search" class="search">
+      <label for="course-search">搜索课程与实验</label>
+      <input id="course-search" type="search" autocomplete="off" data-index="search.json" placeholder="例如 MCP、Tool Calling">
+      <p id="search-status" aria-live="polite" hidden></p>
+      <ul id="search-results" hidden></ul>
+    </form>
+    <div class="cards">{{courses}}</div>
+  </section>
+  <section class="section"><h2>推荐路线</h2><div class="route-list">{{routes}}</div></section>
+  <section class="section"><h2>动手实验</h2><div class="buttons"><a class="button" href="labs/python/README.html">Python</a><a class="button" href="labs/typescript/README.html">TypeScript</a></div><ul class="lab-list">{{labs}}</ul></section>
+  <section class="section"><h2>安装与更新</h2>
+    <p>打开 Skill 即可检查课程版本并按需加载。学习档案存于本地。</p>
+    <div class="buttons">
+      <a class="button" href="install.html">安装 Skill</a>
+      <a class="button" href="CHANGELOG.html">v{{version}} 更新记录</a>
+      <a class="button" href="CONTRIBUTING.html">维护与发布</a>
+    </div>
+  </section>
+  <section class="section"><h2>贡献者</h2>
+    <div class="cards">
+      <a class="card contributor" href="https://github.com/caitomato">
+        <img alt="" width="48" height="48" loading="lazy" src="https://avatars.githubusercontent.com/u/102409096?v=4&amp;s=96">
+        <strong>caitomato · 创始人及维护者</strong>
+      </a>
+      <a class="card" href="https://github.com/caitomato/agent-school/graphs/contributors">
+        <img alt="GitHub 贡献者" height="36" loading="lazy" src="https://contrib.rocks/image?repo=caitomato/agent-school">
+      </a>
+      <a class="card" href="CONTRIBUTORS.html">贡献记录与 AI 协作</a>
+    </div>
+  </section>
+</main>

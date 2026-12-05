@@ -4,7 +4,7 @@
 
 Use Codex, Claude Code, or another file-capable agent as your tutor. Ask it to open the repository and read the [school entry](school.md), or open the [web reader](https://caitomato.github.io/agent-school/). The tutor checks your starting level and teaches one lesson or lab at a time.
 
-The default language is Simplified Chinese. See the [catalog](references/curriculum.md), [labs](labs/README.md), [installation](install.md), and [migration report](reports/migration-report.md).
+V2 includes a TypeScript loader, a Vite site, and a standalone CLI. Run the paired [Python labs](labs/python/README.md) and [TypeScript labs](labs/typescript/README.md) with mock models. The default language is Simplified Chinese. See the [catalog](references/curriculum.md), [labs](labs/README.md), [installation](install.md), and [migration report](reports/migration-report.md).
 
 ## Founder & Maintainer
 

@@ -1,5 +1,11 @@
 # 更新日志
 
+## 2.0.0
+
+- 加载器、同步、存档、课程规划和清单生成采用 strict TypeScript，保留原命令入口和存档格式。
+- HTML 模板和 Vite 前端增加课程搜索及贡献者入口。
+- 新增独立 CLI 与 Python、TypeScript 双语言实验。
+
 ## 1.0.2
 
 - GitHub Raw 无法访问时通过 GitHub Contents API 获取同一版本的文件。

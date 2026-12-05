@@ -7,17 +7,8 @@ import { makeManifest } from "./build-manifest.mjs";
 import { catalog, list, root } from "./catalog.mjs";
 import { identifier } from "../publish/loader/scripts/runtime.mjs";
 
-export function splitFrontmatter(body) {
-  const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n/.exec(body);
-  if (!match) return { fields: new Map(), markdown: body };
-  const fields = new Map();
-  for (const line of match[1].split(/\r?\n/)) {
-    const field = /^([a-z][a-z0-9-]*):[ \t]+(.+)$/.exec(line);
-    if (!field || fields.has(field[1])) throw new Error("Malformed frontmatter");
-    fields.set(field[1], field[2]);
-  }
-  return { fields, markdown: body.slice(match[0].length) };
-}
+import { splitFrontmatter } from "./frontmatter.mts";
+export { splitFrontmatter } from "./frontmatter.mts";
 const md = new MarkdownIt();
 export async function validate(directory = root) {
   const manifest = await makeManifest(directory, { check: true });

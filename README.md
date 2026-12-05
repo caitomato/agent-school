@@ -14,9 +14,9 @@ C²AI Agent 工程学校由你的 Codex、Claude Code 或其他 Agent 担任导�
 
 ## 课程与实战
 
-[六套课程入口](references/curriculum.md) 提供独立的原创学习任务。[五条路线](references/learning-routes.md) 和 [十个实验及毕业项目](labs/README.md) 贯穿入门、源码和工程实践。持有原始资料包的学习者可以自行提取完整文字和图解。[迁移报告](reports/migration-report.md)
+[六套课程入口](references/curriculum.md) 提供独立的原创学习任务。[五条路线](references/learning-routes.md) 和 [十个实验及毕业项目](labs/README.md) 贯穿入门、源码和工程实践。可选 [Python 实验](labs/python/README.md) 或 [TypeScript 实验](labs/typescript/README.md)。持有原始资料包的学习者可以自行提取完整文字和图解。[迁移报告](reports/migration-report.md)
 
-课程按需同步，存档留在本地。[English](README.en.md) · [贡献与发布](CONTRIBUTING.md) · [版权](NOTICE.md)
+课程按需同步，存档留在本地。V2 使用 TypeScript 加载器、独立 CLI 和 Vite 静态站。[English](README.en.md) · [贡献与发布](CONTRIBUTING.md) · [版权](NOTICE.md)
 
 ## Founder & Maintainer
 

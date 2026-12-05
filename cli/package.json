@@ -1,0 +1,13 @@
+{
+  "name": "@caitomato/agent-school",
+  "version": "2.0.0",
+  "description": "Install the C²AI Agent School Skill for Codex or Claude Code",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "c2ai-school": "dist/cli/src/index.mjs" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=22.18" },
+  "repository": "git+https://github.com/caitomato/agent-school.git",
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "scripts": { "prepack": "node ../scripts/build-cli.mts" }
+}

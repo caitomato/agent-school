@@ -2,9 +2,9 @@
   "schema_version": 1,
   "name": "c2ai-agent-school",
   "repository": "https://github.com/caitomato/agent-school",
-  "version": "1.0.2",
-  "revision": "v1.0.2",
-  "published_at": "2026-12-05T15:45:00+08:00",
+  "version": "2.0.0",
+  "revision": "v2.0.0",
+  "published_at": "2026-12-05T16:23:08+08:00",
   "entry": "school.md",
   "changelog": "CHANGELOG.md",
   "minimum_loader_version": "1.0.0",
@@ -79,13 +79,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "c804f43feb2890cb271f33aed53f3a58f46fd12122b65b19c9b032222eae080c",
-      "size": 521
+      "sha256": "fbf24cd2265d2912be468ab36f9ffea0660e5986304bf0e15a33645eecd1622b",
+      "size": 788
     },
     {
       "path": "CONTRIBUTING.md",
-      "sha256": "8a83c3def2794d9aa2b2c758c341bc7ca6fd42a8ff6d0449c1a199081640c396",
-      "size": 3263
+      "sha256": "2e28116fabab8dea707719e5bf6f93dfb5b065933b83f949014d188e3faa519b",
+      "size": 4164
     },
     {
       "path": "CONTRIBUTORS.md",
@@ -104,13 +104,13 @@
     },
     {
       "path": "README.en.md",
-      "sha256": "acb9b07f44ac6462cd44db620719b51815bb5354e45ae532ac12fd91c407f6ac",
-      "size": 2406
+      "sha256": "91ad6cefa8f293b4b5854716dc9c0ef58ea063d77730e4cbeeb4d2c58291410a",
+      "size": 2593
     },
     {
       "path": "README.md",
-      "sha256": "29ec9d26cffc5ba44dcd06a3d137df50565db936a6abe5276481a23fb6ecd5ec",
-      "size": 3034
+      "sha256": "4989efb975b3c3607b36ec063c4dbaeabea9d82572c9779f647095d0493eede0",
+      "size": 3198
     },
     {
       "path": "SKILL.md",
@@ -335,13 +335,13 @@
     },
     {
       "path": "install.md",
-      "sha256": "08c4a07eee8bc0e613cb609c3f0fde40feb692c90945d1688446dfc728bb3542",
-      "size": 1111
+      "sha256": "77c108ff99b712dfedbd5d32076bec98eccb54ec4acf5f941b715539c55b7f3d",
+      "size": 1680
     },
     {
       "path": "labs/README.md",
-      "sha256": "02cb60ff833e0ccb6688e7f0a94f0e9bdfac6adb30d46d59bfa32ef47cce7200",
-      "size": 850
+      "sha256": "ed9a7ec37efb94e533e544a63fbd98af99ed90859a17bdc18ac8ba5c1b3ab5fd",
+      "size": 990
     },
     {
       "path": "labs/agent-loop/README.md",
@@ -384,6 +384,11 @@
       "size": 799
     },
     {
+      "path": "labs/python/README.md",
+      "sha256": "f27124b5ab1a10a5271c42f151d9e86e4b55dcd182ec865221d3c14ef84cce94",
+      "size": 1678
+    },
+    {
       "path": "labs/session-jsonl/README.md",
       "sha256": "ca5e994b6137e1cbd4d316804006be3d8e0260f49e14a6d0cae7cede48994383",
       "size": 783
@@ -402,6 +407,16 @@
       "path": "labs/tool-calling/README.md",
       "sha256": "3fcb95eca8356cbadd77d19f185f3d8995b3dcf328537a5ff6230c2230807527",
       "size": 816
+    },
+    {
+      "path": "labs/typescript/README.md",
+      "sha256": "398130e407a56d91ba242e392fbd5dbe8dce597ce91916d9f0f3ac301bdb88d8",
+      "size": 1029
+    },
+    {
+      "path": "labs/typescript/tsconfig.json",
+      "sha256": "f20cdec62cf87a36d78d3c82711d60fb9edc72e2192e3529dc0d641cbb373a1a",
+      "size": 65
     },
     {
       "path": "llms.txt",
@@ -474,5 +489,5 @@
       "size": 2147
     }
   ],
-  "content_id": "711589885c316a6bd6d4aee5f7390c28cfb76b70b1b733f407ffbaaf3bafcf25"
+  "content_id": "7fa2b7ff91aeee4f5a690e331a0a6475467b417b50621aff5c01c3722206feb1"
 }
