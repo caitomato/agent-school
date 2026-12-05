@@ -33,4 +33,4 @@
 
 ## 待发布核验
 
-目标 GitHub 仓库尚待创建或授权访问。真实 GitHub 链接独立触发教学和 Pages 云端部署等待发布后验证。Claude Code 的项目安装方式通过本地测试，实际教学请求因 API 连接被拒绝而未验证。公开版提供每个方向的原创导读与实验。恢复的完整教材等待权利方授权。上游仓库许可证请求遇到连接中断或速率限制，引用具体源码前按 [来源规则](../references/source-policy.md) 核对固定提交和授权。原件里没有明确可解析映射的相对源码链接保留原引用。 [发布步骤](../CONTRIBUTING.md) · [迁移报告](migration-report.md)
+发布状态可在 [GitHub Actions](https://github.com/caitomato/agent-school/actions) 查看。Claude Code 的项目安装方式通过本地测试，实际教学请求因 API 连接被拒绝而未验证。公开版提供每个方向的原创导读与实验。恢复的完整教材等待权利方授权。上游仓库许可证请求遇到连接中断或速率限制，引用具体源码前按 [来源规则](../references/source-policy.md) 核对固定提交和授权。原件里没有明确可解析映射的相对源码链接保留原引用。 [发布步骤](../CONTRIBUTING.md) · [迁移报告](migration-report.md)

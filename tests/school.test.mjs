@@ -110,6 +110,8 @@ test("release changes appear lazily, corruption and outage keep a verified cache
   const home = await temp(t);
   const repo = await temp(t);
   const old = await readJson(join(root, "manifest.json"));
+  const [major, minor, patch] = old.version.split(".").map(Number);
+  const nextVersion = [major, minor, patch + 1].join(".");
   for (const name of ["courses", "references", "labs", "school.md", "CHANGELOG.md", "release.json"]) {
     await cp(join(root, name), join(repo, name), { recursive: true });
   }
@@ -127,7 +129,7 @@ test("release changes appear lazily, corruption and outage keep a verified cache
   oldCourse.lessons = [];
   await writeFile(join(repo, oldIndex), JSON.stringify(oldCourse));
   await writeFile(join(repo, "release.json"), JSON.stringify({
-    version: "1.1.0", minimum_loader_version: "1.0.0", published_at: "2026-12-05T00:00:00.000Z", migrations: { [oldLesson]: lessonId },
+    version: nextVersion, minimum_loader_version: "1.0.0", published_at: "2026-12-05T00:00:00.000Z", migrations: { [oldLesson]: lessonId },
   }));
   const next = await makeManifest(repo);
   let publish = old;
@@ -161,7 +163,7 @@ test("release changes appear lazily, corruption and outage keep a verified cache
   const student = await store.save({ ...newStudent(), current_course: "pi-agent", current_lesson: oldLesson,
     current_step: "verify", in_progress_lessons: [oldLesson], completed_lessons: ["ai-app-dev--foundations"] }, null);
   const initial = await cache.refresh({ course: student.current_course, lesson: oldLesson });
-  assert.equal(initial.manifest.version, "1.0.0");
+  assert.equal(initial.manifest.version, old.version);
   assert.equal(requests.filter((path) => path.includes("/lessons/")).length, 1);
   await cache.get(old, oldLesson, { offline: true });
   publish = next;
