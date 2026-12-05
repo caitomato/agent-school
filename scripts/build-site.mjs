@@ -98,7 +98,7 @@ async function build(local) {
   for (const [path, directory] of docs) {
     const page = pageOf(path);
     const course = graph.courses.find(({ id }) => path.startsWith("courses/" + id + "/"));
-    const markdown = new MarkdownIt({ linkify: true, highlight(code, language) {
+    const markdown = new MarkdownIt({ html: directory === root && ["README.md", "README.en.md"].includes(path), linkify: true, highlight(code, language) {
       if (language === "mermaid") return '<pre class="mermaid">' + esc(code) + '</pre>';
       return language && hljs.getLanguage(language) ? hljs.highlight(code, { language, ignoreIllegals: true }).value : "";
     } });

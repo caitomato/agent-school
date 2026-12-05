@@ -22,3 +22,11 @@
 在仓库 Settings → Pages → Build and deployment 中选择 GitHub Actions。main 的发布工作流在验证标签和文件后构建及部署。首次启用后可在 Actions 手动运行部署。预设地址为 https://caitomato.github.io/agent-school/ 。站点使用相对路径，也可以位于其他子路径下。
 
 本地用 npm run build，再执行 npm run preview。若有本地导入，使用 npm run build -- --local 生成 dist-local。仅 dist 可以进入 Pages。
+
+## AI 协同开发署名
+
+用可公开文件和明确的验收标准发起独立审查。记录工具、模型或客户端、被审查的提交、发现、采纳的改动及测试结果。[协作记录](https://github.com/caitomato/agent-school/tree/main/reviews/ai)
+
+实际贡献进入 `.github/AI_CONTRIBUTORS.json`，使用完整 SHA 引用。待审查时记录原因并保留任务文件。生态头像使用官方资源。
+
+共同作者须有实际贡献，署名邮箱通过官方资料或 GitHub 已关联的公开提交核验。在实际共同开发的提交中使用 `Co-authored-by: Codex <noreply@openai.com>` 等已核验的 trailer。提交正文与 trailer 之间留空行。合并后检查 GitHub 的归属结果。[GitHub 共同作者说明](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)

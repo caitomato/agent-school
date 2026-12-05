@@ -23,7 +23,7 @@ export const bootFiles = [
   "references/assessment-rubric.md", "references/learning-routes.md",
   "references/learning-graph.json",
 ];
-const rootDocs = new Set(["school.md", "README.md", "README.en.md", "install.md", "llms.txt", "CHANGELOG.md", "NOTICE.md", "CONTRIBUTING.md", "LICENSE", "SKILL.md"]);
+const rootDocs = new Set(["school.md", "README.md", "README.en.md", "install.md", "llms.txt", "CHANGELOG.md", "NOTICE.md", "CONTRIBUTING.md", "CONTRIBUTORS.md", "ACKNOWLEDGEMENTS.md", "LICENSE", "SKILL.md"]);
 
 export function isContentPath(path) {
   if (typeof path !== "string" || path.length > 250 || !/^[A-Za-z0-9][A-Za-z0-9_./-]*$/.test(path)) return false;

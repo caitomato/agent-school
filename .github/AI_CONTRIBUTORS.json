@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "repository": "caitomato/agent-school",
+  "maintainer": {
+    "login": "caitomato",
+    "github": "https://github.com/caitomato",
+    "avatar": "https://avatars.githubusercontent.com/u/102409096?v=4"
+  },
+  "attributionDocs": "https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors",
+  "tools": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "organization": "Anthropic",
+      "website": "https://claude.com/",
+      "github": "https://github.com/anthropics/claude-code",
+      "githubOwner": "anthropics",
+      "bot": "https://github.com/apps/claude",
+      "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "avatarSource": "https://api.github.com/users/anthropics",
+      "status": "review-pending",
+      "contributions": [],
+      "commitShas": [],
+      "coauthor": null,
+      "task": "reviews/ai/claude.md"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "organization": "OpenAI",
+      "website": "https://chatgpt.com/",
+      "github": "https://github.com/openai",
+      "githubOwner": "openai",
+      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "avatarSource": "https://api.github.com/users/openai",
+      "status": "review-pending",
+      "contributions": [],
+      "commitShas": [],
+      "coauthor": null,
+      "task": "reviews/ai/chatgpt.md"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "organization": "OpenAI",
+      "website": "https://openai.com/codex/",
+      "github": "https://github.com/openai/codex",
+      "githubOwner": "openai",
+      "bot": "https://github.com/apps/chatgpt-codex-connector",
+      "avatar": "https://avatars.githubusercontent.com/u/267193182?v=4",
+      "avatarSource": "https://api.github.com/users/codex",
+      "status": "contributed",
+      "contributions": [
+        "项目开发、课程提取、薄加载器、自动化测试与静态网站",
+        "贡献者展示、署名与发布验证"
+      ],
+      "commitShas": [
+        "1fe82d73848e05410930303655dcdf55d7a74ff7"
+      ],
+      "coauthor": {
+        "name": "Codex",
+        "email": "noreply@openai.com",
+        "githubLogin": "codex",
+        "verification": "对公开提交调用 GitHub API 后，作者邮件与归属账号均匹配",
+        "evidence": "https://api.github.com/repos/efs-project/contracts/commits/6ed6937e788f7f4cf3d678f51b102d4c9bd3675f"
+      }
+    },
+    {
+      "id": "glm",
+      "name": "智谱清言 / GLM",
+      "organization": "智谱 AI / Z.ai",
+      "website": "https://chatglm.cn/",
+      "github": "https://github.com/zai-org",
+      "githubOwner": "zai-org",
+      "avatar": "https://avatars.githubusercontent.com/u/223098841?v=4",
+      "avatarSource": "https://api.github.com/users/zai-org",
+      "status": "review-pending",
+      "contributions": [],
+      "commitShas": [],
+      "coauthor": null,
+      "task": "reviews/ai/glm.md"
+    },
+    {
+      "id": "bytedance",
+      "name": "字节跳动 / Trae / 豆包",
+      "organization": "ByteDance",
+      "website": "https://www.trae.ai/",
+      "github": "https://github.com/bytedance/trae-agent",
+      "githubOwner": "bytedance",
+      "avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
+      "avatarSource": "https://api.github.com/users/bytedance",
+      "status": "review-pending",
+      "contributions": [],
+      "commitShas": [],
+      "coauthor": null,
+      "task": "reviews/ai/bytedance.md"
+    }
+  ]
+}

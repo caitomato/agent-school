@@ -73,14 +73,24 @@
   "migrations": {},
   "files": [
     {
+      "path": "ACKNOWLEDGEMENTS.md",
+      "sha256": "4aadb5258fe01ab9db0f789fc4f668edd4bb1c2c781a578cc2f5e6ebfcdbc53b",
+      "size": 625
+    },
+    {
       "path": "CHANGELOG.md",
       "sha256": "00a2350631030a35fced193489c5fad170aafe455edf49d1f8f6c1407a19077b",
       "size": 207
     },
     {
       "path": "CONTRIBUTING.md",
-      "sha256": "2eb9bc662b953da10f95c6886ba9d7b65dc990473352042e0c520a8ae425e2a5",
-      "size": 2358
+      "sha256": "8a83c3def2794d9aa2b2c758c341bc7ca6fd42a8ff6d0449c1a199081640c396",
+      "size": 3263
+    },
+    {
+      "path": "CONTRIBUTORS.md",
+      "sha256": "70ad0b5636b8550ed3c31da7380301e385813a80cd19a3225ba0840f0a6f0331",
+      "size": 785
     },
     {
       "path": "LICENSE",
@@ -94,13 +104,13 @@
     },
     {
       "path": "README.en.md",
-      "sha256": "f13fe21d3b8a6236f5aaaf00a3fdca78ab305445699960c97a9dcd0edf708c8b",
-      "size": 508
+      "sha256": "acb9b07f44ac6462cd44db620719b51815bb5354e45ae532ac12fd91c407f6ac",
+      "size": 2406
     },
     {
       "path": "README.md",
-      "sha256": "9d44e4b70b35213905dd0d3d2f5f75dffa1a263ad58b730f92518b4037a80906",
-      "size": 1177
+      "sha256": "64b71ffe0b60c17ffd96ab5f9747457c895a91fde4fa01d0bce0e51f9d106c3d",
+      "size": 2958
     },
     {
       "path": "SKILL.md",
@@ -464,5 +474,5 @@
       "size": 2147
     }
   ],
-  "content_id": "852956ab3a52ad501dc214ee97a930468baf5cad7ed7e9df52101e971d5a148d"
+  "content_id": "944f3e9cbeead042635120392ed542e573302f9782828e2149d2aee5b7cd8f27"
 }
