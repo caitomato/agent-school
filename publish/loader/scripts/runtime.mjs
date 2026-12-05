@@ -7,7 +7,7 @@ import { setTimeout } from "node:timers/promises";
 
 export const repository = "https://github.com/caitomato/agent-school";
 export const origin = "https://raw.githubusercontent.com/caitomato/agent-school/";
-export const loaderVersion = "1.0.0";
+export const loaderVersion = "1.0.1";
 export const dataDir = () => process.env.C2AI_SCHOOL_HOME || join(homedir(), ".c2ai-agent-school");
 export const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 export const json = (value) => JSON.stringify(value, null, 2) + "\n";
@@ -113,8 +113,8 @@ export function findFile(m, pathOrId) {
   return row;
 }
 
-async function fetchBytes(url, max) {
-  const response = await fetch(url, { redirect: "error", signal: AbortSignal.timeout(8000), cache: "no-store" });
+async function fetchBytes(url, max, fetcher, headers) {
+  const response = await fetcher(url, { redirect: "error", signal: AbortSignal.timeout(8000), cache: "no-store", headers });
   if (!response.ok || !response.body) throw new Error("Download failed: " + response.status + " " + url.pathname);
   const chunks = [];
   let size = 0;
@@ -125,12 +125,25 @@ async function fetchBytes(url, max) {
   }
   return Buffer.concat(chunks, size);
 }
+export async function downloadRepository(url, max, fetcher = fetch) {
+  try {
+    return await fetchBytes(url, max, fetcher);
+  } catch (rawError) {
+    if (!url.href.startsWith(origin)) throw rawError;
+    const [, , , ref, ...pieces] = url.pathname.split("/");
+    const path = pieces.join("/");
+    if (!/^(main|v\d+\.\d+\.\d+)$/.test(ref) || !(isContentPath(path) || path === "manifest.json")) throw rawError;
+    const api = new URL("https://api.github.com/repos/caitomato/agent-school/contents/" + path);
+    api.searchParams.set("ref", ref);
+    return fetchBytes(api, max, fetcher, { Accept: "application/vnd.github.raw+json" });
+  }
+}
 function verify(row, bytes) {
   if (bytes.length !== row.size || sha256(bytes) !== row.sha256) throw new Error("Hash or size mismatch: " + row.path);
   return bytes;
 }
 
-export function createCache({ home = dataDir(), base = origin, download = fetchBytes } = {}) {
+export function createCache({ home = dataDir(), base = origin, download = downloadRepository } = {}) {
   const cache = join(home, "cache");
   const pointer = join(cache, "active.json");
   const manifestPath = (id) => join(cache, "versions", id + ".json");

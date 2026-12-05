@@ -2,9 +2,9 @@
   "schema_version": 1,
   "name": "c2ai-agent-school",
   "repository": "https://github.com/caitomato/agent-school",
-  "version": "1.0.1",
-  "revision": "v1.0.1",
-  "published_at": "2026-12-05T15:35:00+08:00",
+  "version": "1.0.2",
+  "revision": "v1.0.2",
+  "published_at": "2026-12-05T15:45:00+08:00",
   "entry": "school.md",
   "changelog": "CHANGELOG.md",
   "minimum_loader_version": "1.0.0",
@@ -79,8 +79,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "9261f37d0b593a6e7a4ccb05e7370e62d356dc7713f3dddc55764b858b3d49f3",
-      "size": 352
+      "sha256": "c804f43feb2890cb271f33aed53f3a58f46fd12122b65b19c9b032222eae080c",
+      "size": 521
     },
     {
       "path": "CONTRIBUTING.md",
@@ -109,8 +109,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "64b71ffe0b60c17ffd96ab5f9747457c895a91fde4fa01d0bce0e51f9d106c3d",
-      "size": 2958
+      "sha256": "29ec9d26cffc5ba44dcd06a3d137df50565db936a6abe5276481a23fb6ecd5ec",
+      "size": 3034
     },
     {
       "path": "SKILL.md",
@@ -335,8 +335,8 @@
     },
     {
       "path": "install.md",
-      "sha256": "cae29adb4e004bbfea8d49b5782a9f65c7be0e126e751ffdf8ae36325f84e2ab",
-      "size": 1011
+      "sha256": "08c4a07eee8bc0e613cb609c3f0fde40feb692c90945d1688446dfc728bb3542",
+      "size": 1111
     },
     {
       "path": "labs/README.md",
@@ -474,5 +474,5 @@
       "size": 2147
     }
   ],
-  "content_id": "4bd07c193a844ebac77e463e0e8116d7e76d13d80ad57a49f530dca812f485dd"
+  "content_id": "711589885c316a6bd6d4aee5f7390c28cfb76b70b1b733f407ffbaaf3bafcf25"
 }

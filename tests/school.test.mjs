@@ -11,7 +11,7 @@ import { openArchive } from "../scripts/extract-content.mjs";
 import { htmlToNotes } from "../scripts/html-to-notes.mjs";
 import { makeManifest } from "../scripts/build-manifest.mjs";
 import { root } from "../scripts/catalog.mjs";
-import { createCache, isContentPath, readJson, releaseIdentity, validateManifest } from "../publish/loader/scripts/runtime.mjs";
+import { createCache, downloadRepository, isContentPath, readJson, releaseIdentity, validateManifest } from "../publish/loader/scripts/runtime.mjs";
 import { applyRelease, createStateStore, newStudent } from "../publish/loader/scripts/state.mjs";
 
 async function temp(t) {
@@ -104,6 +104,22 @@ test("ZIP names and release paths are constrained and HTML is read as static con
   assert.match(notes, /const x/);
   assert.match(notes, /A\\\|B/);
   assert.doesNotMatch(notes, /throw 1/);
+});
+
+test("an unavailable Raw host falls back to the same GitHub repo, tag and bytes", async () => {
+  const requests = [];
+  const body = "# School entry";
+  const fetcher = async (url, options) => {
+    requests.push({ url, options });
+    if (url.hostname === "raw.githubusercontent.com") throw new Error("Connection reset");
+    return new Response(body);
+  };
+  const url = new URL("https://raw.githubusercontent.com/caitomato/agent-school/v1.0.2/school.md");
+  assert.equal((await downloadRepository(url, 400, fetcher)).toString(), body);
+  assert.equal(requests[1].url.href, "https://api.github.com/repos/caitomato/agent-school/contents/school.md?ref=v1.0.2");
+  assert.equal(requests[1].options.headers.Accept, "application/vnd.github.raw+json");
+  await assert.rejects(downloadRepository(new URL("https://raw.githubusercontent.com/example/repo/main/school.md"), 400, fetcher), /Connection reset/);
+  assert.equal(requests.length, 3);
 });
 
 test("release changes appear lazily, corruption and outage keep a verified cache, existing progress migrates", async (t) => {

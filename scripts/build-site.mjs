@@ -137,7 +137,7 @@ async function build(local) {
       article.includes('class="mermaid"')));
   }
   await out("index.html", home(graph, manifest.version, local));
-  for (const path of ["manifest.json", ...[...shipped].filter((path) => /\.(json|txt)$/.test(path))]) await out(path, await readFile(join(root, path)));
+  for (const path of ["manifest.json", ...[...shipped].filter((path) => /\.(md|json|txt)$/.test(path))]) await out(path, await readFile(join(root, path)));
   for (const path of ["site.css", "site.js"]) await out("assets/" + path, await readFile(join(root, "web", path)));
   for (const [input, output] of [["dist/mermaid.min.js", "mermaid.min.js"], ["LICENSE", "MERMAID-LICENSE"], ["THIRD_PARTY_NOTICES", "MERMAID-NOTICES"]]) {
     await out("assets/" + output, await readFile(join(root, "node_modules/mermaid", input)));

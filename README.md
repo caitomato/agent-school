@@ -10,7 +10,7 @@ C²AI Agent 工程学校由你的 Codex、Claude Code 或其他 Agent 担任导�
 
 > 读取 https://github.com/caitomato/agent-school 中的 README.md 和 school.md，作为我的 Agent 工程导师，带我开始学习。
 
-[教务入口](school.md) · [安装 Skill](install.md) · [网页阅读器](https://caitomato.github.io/agent-school/)
+[教务入口](school.md) · [安装 Skill](install.md) · [网页阅读器](https://caitomato.github.io/agent-school/) · [在线教务入口](https://caitomato.github.io/agent-school/school.md)
 
 ## 课程与实战
 

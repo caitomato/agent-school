@@ -1,5 +1,10 @@
 # 更新日志
 
+## 1.0.2
+
+- GitHub Raw 无法访问时通过 GitHub Contents API 获取同一版本的文件。
+- GitHub Pages 提供供 Agent 直接读取的 Markdown 教务入口。
+
 ## 1.0.1
 
 - 加入中英文贡献者与 AI 生态展示、署名记录及审查任务。
