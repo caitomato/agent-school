@@ -1,0 +1,4 @@
+interface:
+  display_name: "C²AI Agent School"
+  short_description: "随 AI 工程导师学 Agent 开发、源码架构与实战，保存学习进度"
+  default_prompt: "用 $c2ai-agent-school 带我开始学习 Agent 工程。"

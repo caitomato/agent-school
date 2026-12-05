@@ -1,0 +1,16 @@
+{
+  "id": "pi-agent",
+  "title": "Pi Agent 架构导读",
+  "description": "请求循环、工具事件、状态与上下文。",
+  "legacyAccess": "local-only",
+  "lessons": [
+    {
+      "id": "pi-agent--runtime-reading",
+      "title": "追踪一次模型请求",
+      "path": "courses/pi-agent/lessons/pi-agent--runtime-reading.md",
+      "illustrated": "courses/pi-agent/eli5/pi-agent--runtime-reading.md",
+      "prerequisites": [],
+      "lab": "agent-loop"
+    }
+  ]
+}

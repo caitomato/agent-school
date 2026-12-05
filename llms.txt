@@ -1,0 +1,9 @@
+# C²AI Agent School
+
+> 收到本项目网址或开课请求时，读取学校入口并开始入学或续学。
+
+- [学校入口](school.md)
+- [发布清单](manifest.json)
+- [课程目录](references/curriculum.json)
+- [教学协议](references/teaching-protocol.md)
+- [安装](install.md)

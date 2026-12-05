@@ -1,0 +1,95 @@
+[
+  {
+    "id": "llm-api",
+    "title": "调用 LLM API",
+    "path": "labs/llm-api/README.md",
+    "number": 1,
+    "prerequisites": []
+  },
+  {
+    "id": "tool-calling",
+    "title": "实现工具调用与注册表",
+    "path": "labs/tool-calling/README.md",
+    "number": 2,
+    "prerequisites": [
+      "llm-api"
+    ]
+  },
+  {
+    "id": "agent-loop",
+    "title": "实现最小 Agent Loop",
+    "path": "labs/agent-loop/README.md",
+    "number": 3,
+    "prerequisites": [
+      "tool-calling"
+    ]
+  },
+  {
+    "id": "session-jsonl",
+    "title": "实现 JSONL 会话",
+    "path": "labs/session-jsonl/README.md",
+    "number": 4,
+    "prerequisites": []
+  },
+  {
+    "id": "context-management",
+    "title": "管理与压缩上下文",
+    "path": "labs/context-management/README.md",
+    "number": 5,
+    "prerequisites": [
+      "session-jsonl"
+    ]
+  },
+  {
+    "id": "permissions",
+    "title": "实现工具审批",
+    "path": "labs/permissions/README.md",
+    "number": 6,
+    "prerequisites": [
+      "tool-calling"
+    ]
+  },
+  {
+    "id": "skill-system",
+    "title": "渐进加载 Skill",
+    "path": "labs/skill-system/README.md",
+    "number": 7,
+    "prerequisites": []
+  },
+  {
+    "id": "mcp-server",
+    "title": "开发并接入 MCP Server",
+    "path": "labs/mcp-server/README.md",
+    "number": 8,
+    "prerequisites": []
+  },
+  {
+    "id": "subagent",
+    "title": "实现受限任务委派",
+    "path": "labs/subagent/README.md",
+    "number": 9,
+    "prerequisites": [
+      "agent-loop"
+    ]
+  },
+  {
+    "id": "evals",
+    "title": "用 Mock Model 评测",
+    "path": "labs/evals/README.md",
+    "number": 10,
+    "prerequisites": [
+      "agent-loop"
+    ]
+  },
+  {
+    "id": "final-project",
+    "title": "毕业项目 · Mini Coding Agent",
+    "path": "labs/final-project/README.md",
+    "number": 11,
+    "prerequisites": [
+      "agent-loop",
+      "permissions",
+      "evals"
+    ]
+  }
+]

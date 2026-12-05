@@ -1,0 +1,72 @@
+[
+  {
+    "id": "beginner",
+    "title": "零基础 Agent 工程师",
+    "description": "从本地 Mock 请求走到毕业项目。",
+    "sequence": [
+      "ai-app-dev--foundations",
+      "llm-api",
+      "tool-calling",
+      "agent-loop",
+      "pi-agent--runtime-reading",
+      "tinycode--harness-reading",
+      "final-project"
+    ]
+  },
+  {
+    "id": "coding-agent",
+    "title": "手写 Coding Agent",
+    "description": "实现工具调用、循环、落盘与审批。",
+    "sequence": [
+      "llm-api",
+      "tool-calling",
+      "agent-loop",
+      "pi-agent--runtime-reading",
+      "tinycode--harness-reading",
+      "final-project"
+    ]
+  },
+  {
+    "id": "architecture",
+    "title": "Agent 架构工程师",
+    "description": "从运行时出发，比较各项目的系统边界。",
+    "sequence": [
+      "pi-agent--runtime-reading",
+      "tinycode--harness-reading",
+      "miniclaw--execution-model",
+      "happyclaw--workspace-boundaries",
+      "craft-agents--desktop-boundaries",
+      "final-project"
+    ]
+  },
+  {
+    "id": "production",
+    "title": "生产级 Agent 产品开发",
+    "description": "练习持久化、隔离、权限与故障回放。",
+    "sequence": [
+      "miniclaw--execution-model",
+      "happyclaw--workspace-boundaries",
+      "craft-agents--desktop-boundaries",
+      "session-jsonl",
+      "permissions",
+      "evals",
+      "final-project"
+    ]
+  },
+  {
+    "id": "harness",
+    "title": "Agent Harness Engineering 专项",
+    "description": "逐项实现模型之外的执行与验证机制。",
+    "sequence": [
+      "agent-loop",
+      "context-management",
+      "tool-calling",
+      "permissions",
+      "skill-system",
+      "mcp-server",
+      "subagent",
+      "evals",
+      "final-project"
+    ]
+  }
+]

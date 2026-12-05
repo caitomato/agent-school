@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "name": "c2ai-agent-school",
+  "repository": "https://github.com/caitomato/agent-school",
+  "version": "1.0.0",
+  "revision": "v1.0.0",
+  "published_at": "2026-12-05T00:00:00+08:00",
+  "entry": "school.md",
+  "changelog": "CHANGELOG.md",
+  "minimum_loader_version": "1.0.0",
+  "courses": [
+    {
+      "id": "ai-app-dev",
+      "index": "courses/ai-app-dev/course.json",
+      "lessons": [
+        {
+          "id": "ai-app-dev--foundations",
+          "path": "courses/ai-app-dev/lessons/ai-app-dev--foundations.md"
+        }
+      ]
+    },
+    {
+      "id": "craft-agents",
+      "index": "courses/craft-agents/course.json",
+      "lessons": [
+        {
+          "id": "craft-agents--desktop-boundaries",
+          "path": "courses/craft-agents/lessons/craft-agents--desktop-boundaries.md"
+        }
+      ]
+    },
+    {
+      "id": "happyclaw",
+      "index": "courses/happyclaw/course.json",
+      "lessons": [
+        {
+          "id": "happyclaw--workspace-boundaries",
+          "path": "courses/happyclaw/lessons/happyclaw--workspace-boundaries.md"
+        }
+      ]
+    },
+    {
+      "id": "miniclaw",
+      "index": "courses/miniclaw/course.json",
+      "lessons": [
+        {
+          "id": "miniclaw--execution-model",
+          "path": "courses/miniclaw/lessons/miniclaw--execution-model.md"
+        }
+      ]
+    },
+    {
+      "id": "pi-agent",
+      "index": "courses/pi-agent/course.json",
+      "lessons": [
+        {
+          "id": "pi-agent--runtime-reading",
+          "path": "courses/pi-agent/lessons/pi-agent--runtime-reading.md"
+        }
+      ]
+    },
+    {
+      "id": "tinycode",
+      "index": "courses/tinycode/course.json",
+      "lessons": [
+        {
+          "id": "tinycode--harness-reading",
+          "path": "courses/tinycode/lessons/tinycode--harness-reading.md"
+        }
+      ]
+    }
+  ],
+  "migrations": {},
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "00a2350631030a35fced193489c5fad170aafe455edf49d1f8f6c1407a19077b",
+      "size": 207
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "2eb9bc662b953da10f95c6886ba9d7b65dc990473352042e0c520a8ae425e2a5",
+      "size": 2358
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "634eb320025847cd0c949a3f44cb666c0666b50dd6289d6ea66d2d83960a0635",
+      "size": 1102
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "62bcebf636ed5da0ac776170eb22b1ad0924b7db83bd3695efe4c58a0d639bbd",
+      "size": 546
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "f13fe21d3b8a6236f5aaaf00a3fdca78ab305445699960c97a9dcd0edf708c8b",
+      "size": 508
+    },
+    {
+      "path": "README.md",
+      "sha256": "9d44e4b70b35213905dd0d3d2f5f75dffa1a263ad58b730f92518b4037a80906",
+      "size": 1177
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "52616dcb791d31e46b82a16e801af662c4b9b90d08888242c16da382a7c49b92",
+      "size": 587
+    },
+    {
+      "path": "courses/ai-app-dev/assessments/check.md",
+      "sha256": "f42c04232d47233414d57aa1d5fb37d3e447c9f1ed6e121f0693148cd6d68ea2",
+      "size": 166
+    },
+    {
+      "path": "courses/ai-app-dev/course.json",
+      "sha256": "76e8def1f2b937419139dcc811ae40bea338ea3eb00dc2c3dd3abf1d6015a893",
+      "size": 520
+    },
+    {
+      "path": "courses/ai-app-dev/eli5/ai-app-dev--foundations.md",
+      "sha256": "6f0b245bc9db066fd52ce6b9e530b74c99117923781303e2071a67170eedf311",
+      "size": 322
+    },
+    {
+      "path": "courses/ai-app-dev/exercises/README.md",
+      "sha256": "b8d987f347b9d0f364f78ecc44c6f36c152c1d87ea90f76dd3cb568512faa10b",
+      "size": 118
+    },
+    {
+      "path": "courses/ai-app-dev/index.md",
+      "sha256": "5fbb3d0fb84bfec7508693267ec16b69c4779f45ca9d3b0cba83f3b108cbc6d1",
+      "size": 303
+    },
+    {
+      "path": "courses/ai-app-dev/lessons/ai-app-dev--foundations.md",
+      "sha256": "27fa44caf00f7bf36499e12a5a0e335c901fafb11b2454ddde1ffb522507a54d",
+      "size": 434,
+      "lesson_id": "ai-app-dev--foundations"
+    },
+    {
+      "path": "courses/ai-app-dev/sources.json",
+      "sha256": "5c9614f086ff5c0115ab784b00755ba6a6692de4e3a25b7b2858333e7950ff7e",
+      "size": 127
+    },
+    {
+      "path": "courses/craft-agents/assessments/check.md",
+      "sha256": "9648e20b972be439e2df62ecb70583785129cba7c21cb44d99d48e12a36487d5",
+      "size": 134
+    },
+    {
+      "path": "courses/craft-agents/course.json",
+      "sha256": "90afe93cb5e5b78a6e28c1577abc3d4e3284d229625b225d5031c2fbce52d1ca",
+      "size": 522
+    },
+    {
+      "path": "courses/craft-agents/eli5/craft-agents--desktop-boundaries.md",
+      "sha256": "215ba94def2a4d415aa2772bdf3ddb727dd557c07cf1fd487f12b54ba1a3fc74",
+      "size": 317
+    },
+    {
+      "path": "courses/craft-agents/exercises/README.md",
+      "sha256": "89bebdc0677774e989b15fd4a315a0575e2d66f3656940a527a3df96a50849a3",
+      "size": 121
+    },
+    {
+      "path": "courses/craft-agents/index.md",
+      "sha256": "4b8fe42422ea226244cca278008a058a8995298f383ed06b38ac3804e9464229",
+      "size": 287
+    },
+    {
+      "path": "courses/craft-agents/lessons/craft-agents--desktop-boundaries.md",
+      "sha256": "fb8acd7f6eaa3979141a73cafea36bd82e3268fefdd6d8854516c124c8e7ec6a",
+      "size": 397,
+      "lesson_id": "craft-agents--desktop-boundaries"
+    },
+    {
+      "path": "courses/craft-agents/sources.json",
+      "sha256": "bf7951957dc1c35dd5a09c80b4a1c2a886335efe2d5fc147263e68c60941ab75",
+      "size": 196
+    },
+    {
+      "path": "courses/happyclaw/assessments/check.md",
+      "sha256": "bddf35245fc1a8875358b293a6382c809b02b65b81dfa2bb5b2ed9a5b2f7487d",
+      "size": 145
+    },
+    {
+      "path": "courses/happyclaw/course.json",
+      "sha256": "d104f44617ebff599ca6e920e5ccbf0960a6a0939018189e1007962e51711bbb",
+      "size": 507
+    },
+    {
+      "path": "courses/happyclaw/eli5/happyclaw--workspace-boundaries.md",
+      "sha256": "eff8c8b22f66fb0ed6a62f6ad396944a15a04019b0254ad06150ff688126c4c1",
+      "size": 310
+    },
+    {
+      "path": "courses/happyclaw/exercises/README.md",
+      "sha256": "e1500b1fbf4443319ba643bb43a2f9e05485d2de1c88bf06aa6f52db5f6d921c",
+      "size": 122
+    },
+    {
+      "path": "courses/happyclaw/index.md",
+      "sha256": "6011496a97c69d7648473949a600e94b41a6c01a6703110f8fbfb59a27b95dfa",
+      "size": 281
+    },
+    {
+      "path": "courses/happyclaw/lessons/happyclaw--workspace-boundaries.md",
+      "sha256": "bf5eab6e892444ff5acb76949f6e5904d42c559d2db35bbbd973cd022294a8ca",
+      "size": 386,
+      "lesson_id": "happyclaw--workspace-boundaries"
+    },
+    {
+      "path": "courses/happyclaw/sources.json",
+      "sha256": "91af26dacb96dc26d64a9007884b175d0daaec3b45ffd8534df186295b73e185",
+      "size": 182
+    },
+    {
+      "path": "courses/miniclaw/assessments/check.md",
+      "sha256": "d12a736e51594792b3a7fb54a506c4abedb170e93c31840219405cbf153adae4",
+      "size": 142
+    },
+    {
+      "path": "courses/miniclaw/course.json",
+      "sha256": "29548837867b998a6b1809039212c83e27f0eb49123d25c00a46b367ba0f8078",
+      "size": 484
+    },
+    {
+      "path": "courses/miniclaw/eli5/miniclaw--execution-model.md",
+      "sha256": "52efaf374f76f81ea4760ec8d1710d1fb2343294eca6fc47d1111fd75f7499b7",
+      "size": 301
+    },
+    {
+      "path": "courses/miniclaw/exercises/README.md",
+      "sha256": "7cb4d8a1089872c087f3115c9ab3ebf05ed2ff5711f2ace6913f22fb85ed8519",
+      "size": 124
+    },
+    {
+      "path": "courses/miniclaw/index.md",
+      "sha256": "6ebd7628b0e90e003f5e0d5c9e5391ff7c2cef473a141fb9bf722e03e89b287e",
+      "size": 265
+    },
+    {
+      "path": "courses/miniclaw/lessons/miniclaw--execution-model.md",
+      "sha256": "5b5f71a42f09ea6d4b1ffc492a551a4d612a7b6baf28348bde995d5a7d2cc1b6",
+      "size": 406,
+      "lesson_id": "miniclaw--execution-model"
+    },
+    {
+      "path": "courses/miniclaw/sources.json",
+      "sha256": "96ef174b7dbf2685fc6bb126bd89c9f38f2b5f8aaff98117d9f310d0ac68188d",
+      "size": 180
+    },
+    {
+      "path": "courses/pi-agent/assessments/check.md",
+      "sha256": "5adb66eb87736e33d3ccd88ae3ac2a11e8850aed1c6172aeff929f87c9f7740e",
+      "size": 166
+    },
+    {
+      "path": "courses/pi-agent/course.json",
+      "sha256": "b0cf154243b179ac7377c322e46a4f190ef8eb62f106db680127c32ac76c3856",
+      "size": 478
+    },
+    {
+      "path": "courses/pi-agent/eli5/pi-agent--runtime-reading.md",
+      "sha256": "9c4ff5c914d01662fdc56c77ef5d549ca92b50a39b984ae8c34a5baf0bd72dce",
+      "size": 310
+    },
+    {
+      "path": "courses/pi-agent/exercises/README.md",
+      "sha256": "d7e1de11d9207ebb140c24fdf599b59ec9d947f536daf53e41a61c99c4b4dab9",
+      "size": 121
+    },
+    {
+      "path": "courses/pi-agent/index.md",
+      "sha256": "63d186ed16787a75b8ad1ad99a19a88fa667118a4eb80702e0836726e3cfa137",
+      "size": 262
+    },
+    {
+      "path": "courses/pi-agent/lessons/pi-agent--runtime-reading.md",
+      "sha256": "d69918867f1ca92497e2a4c68123300112a1aee3083f447f19ff53154b49c1db",
+      "size": 413,
+      "lesson_id": "pi-agent--runtime-reading"
+    },
+    {
+      "path": "courses/pi-agent/sources.json",
+      "sha256": "6bc9afee42630694b0eaa47c55120701a75755ccfd0265c44b28c396aee6ee14",
+      "size": 181
+    },
+    {
+      "path": "courses/tinycode/assessments/check.md",
+      "sha256": "5d3b69a6d01db1dade4cdc580dd9f1f257b9a0eb5ca9ff8498e4f74051698116",
+      "size": 136
+    },
+    {
+      "path": "courses/tinycode/course.json",
+      "sha256": "9c45b6e4ab7ae7543aab36dbfc4dad5c8bef393403de4a70fda7e927d1c6a286",
+      "size": 489
+    },
+    {
+      "path": "courses/tinycode/eli5/tinycode--harness-reading.md",
+      "sha256": "3965244a8a3e728be863dae1bced8e8159833d377011c8743e6812233d9a6511",
+      "size": 307
+    },
+    {
+      "path": "courses/tinycode/exercises/README.md",
+      "sha256": "e1500b1fbf4443319ba643bb43a2f9e05485d2de1c88bf06aa6f52db5f6d921c",
+      "size": 122
+    },
+    {
+      "path": "courses/tinycode/index.md",
+      "sha256": "3b77aaa4686f81db5212affc166ab15903ee92955e2167c62dd08a67dd03d1ef",
+      "size": 272
+    },
+    {
+      "path": "courses/tinycode/lessons/tinycode--harness-reading.md",
+      "sha256": "81860eb886ae9deacf57d676408eecc22035c4cb58b7e89b9e1cb127a5114cae",
+      "size": 396,
+      "lesson_id": "tinycode--harness-reading"
+    },
+    {
+      "path": "courses/tinycode/sources.json",
+      "sha256": "3a9e63b7347072b74ea044a5995fcfc34d328a68a3e9456882680fae3265961f",
+      "size": 180
+    },
+    {
+      "path": "install.md",
+      "sha256": "cae29adb4e004bbfea8d49b5782a9f65c7be0e126e751ffdf8ae36325f84e2ab",
+      "size": 1011
+    },
+    {
+      "path": "labs/README.md",
+      "sha256": "02cb60ff833e0ccb6688e7f0a94f0e9bdfac6adb30d46d59bfa32ef47cce7200",
+      "size": 850
+    },
+    {
+      "path": "labs/agent-loop/README.md",
+      "sha256": "d0764cef21e7880d9674e0280b61d06ed078402ebb02169bc430f07e52791dae",
+      "size": 810
+    },
+    {
+      "path": "labs/catalog.json",
+      "sha256": "7acc07d197cf06ae6d42c79a01fcb75b5706b536a633263fb223e94102de5cd5",
+      "size": 1933
+    },
+    {
+      "path": "labs/context-management/README.md",
+      "sha256": "cd04ddaeaa0fa7d36d2c34d966a8d6e06fceb45ecfdf087c3a4ff30bfd791e22",
+      "size": 816
+    },
+    {
+      "path": "labs/evals/README.md",
+      "sha256": "70e7dfa337d734e8b64e900dac689ec1b99e2577bd5a655f6282f6e6e85b9abd",
+      "size": 769
+    },
+    {
+      "path": "labs/final-project/README.md",
+      "sha256": "917312c0755cb2886df32b6ce54911c52ca63bd2d1507b37e03d219570006902",
+      "size": 1048
+    },
+    {
+      "path": "labs/llm-api/README.md",
+      "sha256": "75c940193c9cd4e94c5d1cffe57507e10d5d53faa2d6b669750c744099510676",
+      "size": 824
+    },
+    {
+      "path": "labs/mcp-server/README.md",
+      "sha256": "b069804d51224562e1c8679590afa8ad2c097e8fe26f94fd62ec05f799bf8f43",
+      "size": 1008
+    },
+    {
+      "path": "labs/permissions/README.md",
+      "sha256": "51062c380289e1928bbf9721e2023769a7f117c58576b056e64ed8eec4a6fbb6",
+      "size": 799
+    },
+    {
+      "path": "labs/session-jsonl/README.md",
+      "sha256": "ca5e994b6137e1cbd4d316804006be3d8e0260f49e14a6d0cae7cede48994383",
+      "size": 783
+    },
+    {
+      "path": "labs/skill-system/README.md",
+      "sha256": "59a4fc62bcef0925d136e82a03d2ad224eabd7bd98f319c1e0e0174ff770b8d3",
+      "size": 792
+    },
+    {
+      "path": "labs/subagent/README.md",
+      "sha256": "02ef2d2971edf909c5a0cc6e51bfd8323c02f872e3ffb26b638d99d0aa07dc15",
+      "size": 824
+    },
+    {
+      "path": "labs/tool-calling/README.md",
+      "sha256": "3fcb95eca8356cbadd77d19f185f3d8995b3dcf328537a5ff6230c2230807527",
+      "size": 816
+    },
+    {
+      "path": "llms.txt",
+      "sha256": "ab7e8efe692639a00aa9df7adf23ef9eea1e23859c63ef6cb28a4c3c436486b5",
+      "size": 291
+    },
+    {
+      "path": "references/assessment-rubric.md",
+      "sha256": "567fec429d0f6396a4eef043d086b9a4b4a62653375f671b6cc3dd2a12af5768",
+      "size": 410
+    },
+    {
+      "path": "references/curriculum.json",
+      "sha256": "973f1e4126ea1b04652c91962a4eea154f527addd2093f13496c4219e464a62f",
+      "size": 5506
+    },
+    {
+      "path": "references/curriculum.md",
+      "sha256": "3831653932465d2dde27792a60b585c82a14a08b4b7b39c87985fcb5d74c4068",
+      "size": 455
+    },
+    {
+      "path": "references/learning-graph.json",
+      "sha256": "7e8b45b88f83aacffc55fa0079fae7ea057c6682be91ef0fe9fc579f7ac3f1a2",
+      "size": 5842
+    },
+    {
+      "path": "references/learning-routes.md",
+      "sha256": "3f7b9b7880f5363e2dca522cd82cbfe543756053eae40b08bde5390b4b319ca5",
+      "size": 611
+    },
+    {
+      "path": "references/onboarding.md",
+      "sha256": "e24eedfc45839fc9a3792f0c05469c5ba932e5ffb078c92b469b77ab2f69e5a8",
+      "size": 757
+    },
+    {
+      "path": "references/routes.json",
+      "sha256": "f7337c86cb2cfaffe007fa5dc714d5adb63f9655ed6f6e12f291d9bdb21c8570",
+      "size": 1790
+    },
+    {
+      "path": "references/safety-policy.md",
+      "sha256": "bf2da2954f880ad1cdbabb118fe6312a9ce636b7843047aa93c47bfac838902b",
+      "size": 468
+    },
+    {
+      "path": "references/source-policy.md",
+      "sha256": "fe38496e334bc17ccaade025e896783da7de4e7e77e4abe38b9edd3b1c346f4d",
+      "size": 308
+    },
+    {
+      "path": "references/state-schema.json",
+      "sha256": "99c3da7bd5c9c36dd6c95c152bf7f7f36eeb3b84cbc8b99c013939c333cd7850",
+      "size": 9345
+    },
+    {
+      "path": "references/student-profile.md",
+      "sha256": "58613056c32dca3a9b897bdaaa1013f445291d40d041f1d672c1486e786b03b9",
+      "size": 867
+    },
+    {
+      "path": "references/teaching-protocol.md",
+      "sha256": "4841683de24d1ee3ddd62c2e670a978dbfcd1efe13d96a052f3a935f729b7b9d",
+      "size": 1053
+    },
+    {
+      "path": "school.md",
+      "sha256": "d465e0d7a1a548255c2031b4ac3dae3e25a6cda031cb1376e5f8ca6b2f19e707",
+      "size": 2147
+    }
+  ],
+  "content_id": "852956ab3a52ad501dc214ee97a930468baf5cad7ed7e9df52101e971d5a148d"
+}

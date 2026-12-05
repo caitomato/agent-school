@@ -1,0 +1,16 @@
+{
+  "id": "tinycode",
+  "title": "TinyCode 项目精讲",
+  "description": "Coding Agent 的装配、注册表、权限与会话。",
+  "legacyAccess": "local-only",
+  "lessons": [
+    {
+      "id": "tinycode--harness-reading",
+      "title": "画出 Harness 的执行边界",
+      "path": "courses/tinycode/lessons/tinycode--harness-reading.md",
+      "illustrated": "courses/tinycode/eli5/tinycode--harness-reading.md",
+      "prerequisites": [],
+      "lab": "permissions"
+    }
+  ]
+}

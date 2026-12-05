@@ -1,0 +1,16 @@
+{
+  "id": "happyclaw",
+  "title": "HappyClaw 项目精讲",
+  "description": "多用户执行器、事件、工作区隔离与持久化。",
+  "legacyAccess": "local-only",
+  "lessons": [
+    {
+      "id": "happyclaw--workspace-boundaries",
+      "title": "验证工作区隔离",
+      "path": "courses/happyclaw/lessons/happyclaw--workspace-boundaries.md",
+      "illustrated": "courses/happyclaw/eli5/happyclaw--workspace-boundaries.md",
+      "prerequisites": [],
+      "lab": "permissions"
+    }
+  ]
+}

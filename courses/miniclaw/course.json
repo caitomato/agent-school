@@ -1,0 +1,16 @@
+{
+  "id": "miniclaw",
+  "title": "Miniclaw 项目精讲",
+  "description": "Agent Profile、Workspace、Session 与执行环境。",
+  "legacyAccess": "local-only",
+  "lessons": [
+    {
+      "id": "miniclaw--execution-model",
+      "title": "比较两种执行环境",
+      "path": "courses/miniclaw/lessons/miniclaw--execution-model.md",
+      "illustrated": "courses/miniclaw/eli5/miniclaw--execution-model.md",
+      "prerequisites": [],
+      "lab": "session-jsonl"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "C2AI Student State",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "student_id",
+    "school_version",
+    "revision",
+    "learning_goal",
+    "selected_route",
+    "current_course",
+    "current_lesson",
+    "current_step",
+    "next_action",
+    "completed_lessons",
+    "in_progress_lessons",
+    "assessment_history",
+    "mistakes",
+    "lab_results",
+    "study_notes",
+    "preferences",
+    "created_at",
+    "updated_at",
+    "skill_profile"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "student_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,140}$"
+    },
+    "school_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "learning_goal": {
+      "type": "string"
+    },
+    "selected_route": {
+      "type": "string"
+    },
+    "current_course": {
+      "type": "string"
+    },
+    "current_lesson": {
+      "type": "string"
+    },
+    "current_step": {
+      "enum": [
+        "",
+        "goal",
+        "intuition",
+        "concept",
+        "evidence",
+        "check",
+        "practice",
+        "verify",
+        "recap"
+      ]
+    },
+    "next_action": {
+      "type": "string"
+    },
+    "completed_lessons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]{0,140}$"
+      }
+    },
+    "in_progress_lessons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]{0,140}$"
+      }
+    },
+    "assessment_history": {
+      "type": "array"
+    },
+    "mistakes": {
+      "type": "array"
+    },
+    "lab_results": {
+      "type": "array"
+    },
+    "study_notes": {
+      "type": "array"
+    },
+    "preferences": {
+      "type": "object",
+      "required": [
+        "format"
+      ],
+      "properties": {
+        "format": {
+          "enum": [
+            "visual",
+            "practice",
+            "source"
+          ]
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "skill_profile": {
+      "type": "object",
+      "required": [
+        "programming",
+        "python",
+        "typescript",
+        "git-terminal",
+        "llm-api",
+        "prompt-context",
+        "tool-calling",
+        "agent-loop",
+        "harness",
+        "architecture",
+        "debugging",
+        "deploy-safety"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "programming": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "python": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "typescript": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "git-terminal": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "llm-api": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "prompt-context": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "tool-calling": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "agent-loop": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "harness": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "architecture": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "debugging": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "deploy-safety": {
+          "type": "object",
+          "required": [
+            "level",
+            "evidence"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "unassessed",
+                "beginner",
+                "understands",
+                "practices",
+                "independent"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

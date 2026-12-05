@@ -1,0 +1,16 @@
+{
+  "id": "craft-agents",
+  "title": "Craft Agents 项目精讲",
+  "description": "桌面进程、会话、RPC、MCP 与自动化。",
+  "legacyAccess": "local-only",
+  "lessons": [
+    {
+      "id": "craft-agents--desktop-boundaries",
+      "title": "追踪桌面交互的请求边界",
+      "path": "courses/craft-agents/lessons/craft-agents--desktop-boundaries.md",
+      "illustrated": "courses/craft-agents/eli5/craft-agents--desktop-boundaries.md",
+      "prerequisites": [],
+      "lab": "mcp-server"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "courses": [
+    {
+      "id": "ai-app-dev",
+      "title": "AI 应用开发工程师三十天速成计划",
+      "description": "终端、Python、模型调用、工具、上下文与评测。",
+      "index": "courses/ai-app-dev/course.json",
+      "lessonCount": 1
+    },
+    {
+      "id": "craft-agents",
+      "title": "Craft Agents 项目精讲",
+      "description": "桌面进程、会话、RPC、MCP 与自动化。",
+      "index": "courses/craft-agents/course.json",
+      "lessonCount": 1
+    },
+    {
+      "id": "happyclaw",
+      "title": "HappyClaw 项目精讲",
+      "description": "多用户执行器、事件、工作区隔离与持久化。",
+      "index": "courses/happyclaw/course.json",
+      "lessonCount": 1
+    },
+    {
+      "id": "miniclaw",
+      "title": "Miniclaw 项目精讲",
+      "description": "Agent Profile、Workspace、Session 与执行环境。",
+      "index": "courses/miniclaw/course.json",
+      "lessonCount": 1
+    },
+    {
+      "id": "pi-agent",
+      "title": "Pi Agent 架构导读",
+      "description": "请求循环、工具事件、状态与上下文。",
+      "index": "courses/pi-agent/course.json",
+      "lessonCount": 1
+    },
+    {
+      "id": "tinycode",
+      "title": "TinyCode 项目精讲",
+      "description": "Coding Agent 的装配、注册表、权限与会话。",
+      "index": "courses/tinycode/course.json",
+      "lessonCount": 1
+    }
+  ],
+  "labs": [
+    {
+      "id": "llm-api",
+      "title": "调用 LLM API",
+      "path": "labs/llm-api/README.md",
+      "number": 1,
+      "prerequisites": []
+    },
+    {
+      "id": "tool-calling",
+      "title": "实现工具调用与注册表",
+      "path": "labs/tool-calling/README.md",
+      "number": 2,
+      "prerequisites": [
+        "llm-api"
+      ]
+    },
+    {
+      "id": "agent-loop",
+      "title": "实现最小 Agent Loop",
+      "path": "labs/agent-loop/README.md",
+      "number": 3,
+      "prerequisites": [
+        "tool-calling"
+      ]
+    },
+    {
+      "id": "session-jsonl",
+      "title": "实现 JSONL 会话",
+      "path": "labs/session-jsonl/README.md",
+      "number": 4,
+      "prerequisites": []
+    },
+    {
+      "id": "context-management",
+      "title": "管理与压缩上下文",
+      "path": "labs/context-management/README.md",
+      "number": 5,
+      "prerequisites": [
+        "session-jsonl"
+      ]
+    },
+    {
+      "id": "permissions",
+      "title": "实现工具审批",
+      "path": "labs/permissions/README.md",
+      "number": 6,
+      "prerequisites": [
+        "tool-calling"
+      ]
+    },
+    {
+      "id": "skill-system",
+      "title": "渐进加载 Skill",
+      "path": "labs/skill-system/README.md",
+      "number": 7,
+      "prerequisites": []
+    },
+    {
+      "id": "mcp-server",
+      "title": "开发并接入 MCP Server",
+      "path": "labs/mcp-server/README.md",
+      "number": 8,
+      "prerequisites": []
+    },
+    {
+      "id": "subagent",
+      "title": "实现受限任务委派",
+      "path": "labs/subagent/README.md",
+      "number": 9,
+      "prerequisites": [
+        "agent-loop"
+      ]
+    },
+    {
+      "id": "evals",
+      "title": "用 Mock Model 评测",
+      "path": "labs/evals/README.md",
+      "number": 10,
+      "prerequisites": [
+        "agent-loop"
+      ]
+    },
+    {
+      "id": "final-project",
+      "title": "毕业项目 · Mini Coding Agent",
+      "path": "labs/final-project/README.md",
+      "number": 11,
+      "prerequisites": [
+        "agent-loop",
+        "permissions",
+        "evals"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "beginner",
+      "title": "零基础 Agent 工程师",
+      "description": "从本地 Mock 请求走到毕业项目。",
+      "sequence": [
+        "ai-app-dev--foundations",
+        "llm-api",
+        "tool-calling",
+        "agent-loop",
+        "pi-agent--runtime-reading",
+        "tinycode--harness-reading",
+        "final-project"
+      ]
+    },
+    {
+      "id": "coding-agent",
+      "title": "手写 Coding Agent",
+      "description": "实现工具调用、循环、落盘与审批。",
+      "sequence": [
+        "llm-api",
+        "tool-calling",
+        "agent-loop",
+        "pi-agent--runtime-reading",
+        "tinycode--harness-reading",
+        "final-project"
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "Agent 架构工程师",
+      "description": "从运行时出发，比较各项目的系统边界。",
+      "sequence": [
+        "pi-agent--runtime-reading",
+        "tinycode--harness-reading",
+        "miniclaw--execution-model",
+        "happyclaw--workspace-boundaries",
+        "craft-agents--desktop-boundaries",
+        "final-project"
+      ]
+    },
+    {
+      "id": "production",
+      "title": "生产级 Agent 产品开发",
+      "description": "练习持久化、隔离、权限与故障回放。",
+      "sequence": [
+        "miniclaw--execution-model",
+        "happyclaw--workspace-boundaries",
+        "craft-agents--desktop-boundaries",
+        "session-jsonl",
+        "permissions",
+        "evals",
+        "final-project"
+      ]
+    },
+    {
+      "id": "harness",
+      "title": "Agent Harness Engineering 专项",
+      "description": "逐项实现模型之外的执行与验证机制。",
+      "sequence": [
+        "agent-loop",
+        "context-management",
+        "tool-calling",
+        "permissions",
+        "skill-system",
+        "mcp-server",
+        "subagent",
+        "evals",
+        "final-project"
+      ]
+    }
+  ]
+}
